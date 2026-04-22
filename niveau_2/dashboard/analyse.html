@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">📊 C C C</div>
+
+    <ul class="nav-links">
+        <li><a href="../frontend/index.html">Accueil</a></li>
+        <li><a href="../dashboard/result.html">Dashboard</a></li>
+        <li><a href="../dashboard/data.html">Data</a></li>
+        <li><a href="../dashboard/analyse.html">Analyse</a></li>
+    </ul>
+</nav>
+
+<section class="container">
+
+    <h2>📊 Analytics Dashboard</h2>
+
+    <!-- KPI -->
+    <div id="stats" class="stats-grid">
+        <div class="card">
+            <h3>Total vues</h3>
+            <p id="total">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Visibilité moyenne</h3>
+            <p id="avg">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>Durée moyenne</h3>
+            <p id="duration">0s</p>
+        </div>
+    </div>
+
+    <!-- FILTRES -->
+    <div class="filters">
+        <select id="filterDevice">
+            <option value="">Tous les devices</option>
+        </select>
+
+        <select id="filterPage">
+            <option value="">Toutes les pages</option>
+        </select>
+    </div>
+
+    <!-- GRAPHIQUES -->
+    <div class="charts">
+
+        <canvas id="viewsChart"></canvas>
+        <canvas id="durationChart"></canvas>
+        <canvas id="deviceChart"></canvas>
+
+    </div>
+
+</section>
+
+<script src="js/analyse.js"></script>
+
+</body>
+</html>

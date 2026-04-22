@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">📊 C C C</div>
+
+    <ul class="nav-links">
+        <li><a href="../frontend/index.html">Accueil</a></li>
+        <li><a href="../dashboard/result.html">Dashboard</a></li>
+        <li><a href="../dashboard/data.html">Data</a></li>
+        <li><a href="../dashboard/analyse.html">Analyse</a></li>
+    </ul>
+</nav>
+
+<h1>📊 Temps moyen d'exposition - Par contenu</h1>
+
+<div class="container">
+
+    <div id="stats">
+        <div class="card">
+            📈 Statistiques en temps réel
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Content</th>
+                <th>Vues</th>
+                <th>Visibilité moyenne</th>
+                <th>Durée moyenne</th>
+            </tr>
+        </thead>
+
+        <tbody id="table"></tbody>
+    </table>
+
+</div>
+
+<script src="js/result.js"></script>
+
+</body>
+</html>

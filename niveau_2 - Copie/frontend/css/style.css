@@ -1,0 +1,175 @@
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+    }
+
+    /* HEADER */
+    h1 {
+        text-align: center;
+        padding: 20px;
+        margin: 0;
+        background: linear-gradient(90deg, #06b6d4, #3b82f6);
+        color: white;
+        font-size: 26px;
+    }
+
+    /* LAYOUT */
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    /* ESPACEMENT (remplacé par scroll naturel plus clean) */
+    .spacer {
+        height: 120px;
+    }
+
+    /* CONTENT BLOCK */
+    .track-content {
+        background: #1e293b;
+        padding: 15px;
+        border-radius: 16px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        transition: 0.3s ease;
+        overflow: hidden;
+        border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .track-content:hover {
+        transform: scale(1.02);
+        background: #273449;
+    }
+
+    /* IMAGE */
+    .track-content img {
+        width: 100%;
+        border-radius: 12px;
+        display: block;
+    }
+
+    /* BADGE ID */
+    .track-content::before {
+        content: attr(data-id);
+        display: block;
+        font-size: 12px;
+        margin-bottom: 10px;
+        color: #94a3b8;
+        letter-spacing: 1px;
+    }
+
+    /* SECTION CENTER */
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    /* SCROLL EFFECT (optionnel futur tracking UX) */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111827;
+    color: white;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+
+/* FEATURES */
+.features {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+
+.feature-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    width: auto;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    background: #273449;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 50px;
+}
+
+.cta button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.cta button:hover {
+    background: #2563eb;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+}
+
+@media (max-width: 768px) {
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .track-content {
+        padding: 10px;
+    }
+}
+
+

@@ -1,0 +1,90 @@
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+    }
+
+    /* HEADER */
+    h1 {
+        text-align: center;
+        padding: 20px;
+        font-size: 28px;
+        background: linear-gradient(90deg, #2563eb, #7c3aed);
+        margin: 0;
+        color: white;
+    }
+
+    /* CONTAINER */
+    .container {
+        padding: 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    /* STATS CARD */
+    #stats {
+        display: flex;
+        justify-content: center;
+        margin: 20px 0;
+    }
+
+    .card {
+        background: #1e293b;
+        padding: 20px 30px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        text-align: center;
+        font-size: 18px;
+        min-width: 250px;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        background: #273449;
+    }
+
+    /* TABLE */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        overflow: hidden;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    thead {
+        background: #2563eb;
+        color: white;
+    }
+
+    th, td {
+        padding: 14px;
+        text-align: center;
+    }
+
+    tbody tr {
+        background: #1e293b;
+        transition: 0.2s;
+    }
+
+    tbody tr:nth-child(even) {
+        background: #273449;
+    }
+
+    tbody tr:hover {
+        background: #334155;
+        transform: scale(1.01);
+    }
+
+    /* BADGES */
+    .badge {
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-size: 12px;
+        background: #22c55e;
+        color: white;
+    }

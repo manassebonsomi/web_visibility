@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">📊 C C C</div>
+
+    <ul class="nav-links">
+        <li><a href="../frontend/index.html">Accueil</a></li>
+        <li><a href="../dashboard/result.html">Dashboard</a></li>
+        <li><a href="../dashboard/data.html">Data</a></li>
+        <li><a href="../dashboard/analyse.html">Analyse</a></li>
+    </ul>
+</nav>
+
+<h1>📊 Données Générales</h1>
+
+<div class="container">
+
+    <div id="stats">
+        <div class="card">
+            📈 Statistiques en temps réel
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Content</th>
+                <th>Visibility</th>
+                <th>Time</th>
+                <th>Duration</th>
+                <th>Device</th>
+                <th>Screen size</th>
+                <th>User Agent</th>
+                <th>Page Path</th>
+            </tr>
+        </thead>
+
+        <tbody id="table"></tbody>
+    </table>
+
+</div>
+
+<div class="container">
+
+    <h2>Statistiques par page</h2>
+
+    <table>
+    <thead>
+    <tr>
+        <th>Page</th>
+        <th>Vues</th>
+        <th>Durée moyenne</th>
+    </tr>
+    </thead>
+
+    <tbody id="pageTable"></tbody>
+    </table>
+
+</div>
+
+<script src="js/data.js"></script>
+
+</body>
+</html>
